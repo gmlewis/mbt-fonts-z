@@ -1,9 +1,9 @@
 name = "gmlewis/fonts-z"
 
-version = "0.20.0"
+version = "0.21.0"
 
 import {
-  "gmlewis/fonts@0.20.0",
+  "gmlewis/fonts@0.21.0",
 }
 
 readme = "README.md"
